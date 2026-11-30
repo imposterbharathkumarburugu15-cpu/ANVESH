@@ -6,6 +6,7 @@ import { BeforeAfterSlider } from '../components/showcase/BeforeAfterSlider';
 import { AgiThreatNarrative } from '../components/showcase/AgiThreatNarrative';
 import { ThreeParadigmsSection } from '../components/showcase/ThreeParadigmsSection';
 import { HowItWorksPipeline } from '../components/showcase/HowItWorksPipeline';
+import { FeedbackEvolutionSection } from '../components/showcase/FeedbackEvolutionSection';
 import { PrivacyFirstSection } from '../components/showcase/PrivacyFirstSection';
 import { ApkDownloadSection } from '../components/showcase/ApkDownloadSection';
 import { ExtensionShowcaseSection } from '../components/showcase/ExtensionShowcaseSection';
@@ -147,6 +148,8 @@ export function AnveshV1ShowcasePage() {
         <div ref={howItWorksRef} className="scroll-mt-20">
           <HowItWorksPipeline />
         </div>
+
+        <FeedbackEvolutionSection />
 
         <PrivacyFirstSection />
 
