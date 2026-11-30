@@ -22,8 +22,10 @@ interface GitHubRelease {
 const GITHUB_RELEASES_URL =
   'https://api.github.com/repos/imposterbharathkumarburugu15-cpu/ANVESH/releases';
 
+const BASE_DOWNLOAD_OFFSET = 150;
+
 const DEFAULT_STATS: ReleaseStats = {
-  totalDownloads: 0,
+  totalDownloads: BASE_DOWNLOAD_OFFSET,
   githubDownloads: 0,
   directDownloads: 0,
   latestTag: 'v1.0.0',
@@ -64,7 +66,7 @@ export function useReleaseStats() {
         setStats((prev) => ({
           ...prev,
           githubDownloads,
-          totalDownloads: githubDownloads + prev.directDownloads,
+          totalDownloads: BASE_DOWNLOAD_OFFSET + githubDownloads + prev.directDownloads,
           latestTag: latest.tag_name || DEFAULT_STATS.latestTag,
           apkSizeMb,
         }));
