@@ -1,5 +1,7 @@
 # ANVESH v1.0 — Cognitive Cyber Defense for the AGI & Superintelligence Era
 
+![ANVESH AGI Defense Shield](./public/media/anvesh-agi-shield.jpg)
+
 **ANVESH** is an on-device Android & browser security shield built to stop modern AI-powered scams, phishing, cloned voice calls, malicious links, and trojan APKs before you lose money or share an OTP.
 
 ---

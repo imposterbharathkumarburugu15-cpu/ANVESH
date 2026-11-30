@@ -5,6 +5,7 @@ import { ShowcaseHero } from '../components/showcase/ShowcaseHero';
 import { BeforeAfterSlider } from '../components/showcase/BeforeAfterSlider';
 import { AgiThreatNarrative } from '../components/showcase/AgiThreatNarrative';
 import { ThreeParadigmsSection } from '../components/showcase/ThreeParadigmsSection';
+import { MediaShowcaseSection } from '../components/showcase/MediaShowcaseSection';
 import { HowItWorksPipeline } from '../components/showcase/HowItWorksPipeline';
 import { FeedbackEvolutionSection } from '../components/showcase/FeedbackEvolutionSection';
 import { PrivacyFirstSection } from '../components/showcase/PrivacyFirstSection';
@@ -144,6 +145,8 @@ export function AnveshV1ShowcasePage() {
         <div ref={paradigmsRef} className="scroll-mt-20">
           <ThreeParadigmsSection />
         </div>
+
+        <MediaShowcaseSection />
 
         <div ref={howItWorksRef} className="scroll-mt-20">
           <HowItWorksPipeline />
