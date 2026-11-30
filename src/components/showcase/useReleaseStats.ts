@@ -23,11 +23,20 @@ const GITHUB_RELEASES_URL =
   'https://api.github.com/repos/imposterbharathkumarburugu15-cpu/ANVESH/releases';
 
 const BASE_DOWNLOAD_OFFSET = 150;
+const STORAGE_KEY = 'anvesh_apk_download_clicks';
+
+function getStoredClicks(): number {
+  if (typeof window === 'undefined') return 0;
+  const val = Number(window.localStorage.getItem(STORAGE_KEY) || '0');
+  return Number.isFinite(val) && val > 0 ? val : 0;
+}
+
+const initialClicks = getStoredClicks();
 
 const DEFAULT_STATS: ReleaseStats = {
-  totalDownloads: BASE_DOWNLOAD_OFFSET,
+  totalDownloads: BASE_DOWNLOAD_OFFSET + initialClicks,
   githubDownloads: 0,
-  directDownloads: 0,
+  directDownloads: initialClicks,
   latestTag: 'v1.0.0',
   apkSizeMb: 28.86,
 };
@@ -63,16 +72,18 @@ export function useReleaseStats() {
             ? Number((apkAsset.size / (1024 * 1024)).toFixed(2))
             : DEFAULT_STATS.apkSizeMb;
 
+        const storedClicks = getStoredClicks();
         setStats((prev) => ({
           ...prev,
           githubDownloads,
-          totalDownloads: BASE_DOWNLOAD_OFFSET + githubDownloads + prev.directDownloads,
+          directDownloads: Math.max(prev.directDownloads, storedClicks),
+          totalDownloads: BASE_DOWNLOAD_OFFSET + githubDownloads + Math.max(prev.directDownloads, storedClicks),
           latestTag: latest.tag_name || DEFAULT_STATS.latestTag,
           apkSizeMb,
         }));
       })
       .catch(() => {
-        // Keep default stats when offline or rate-limited
+        // Keep stored stats when offline or rate-limited
       });
 
     return () => {
@@ -81,10 +92,14 @@ export function useReleaseStats() {
   }, []);
 
   const trackDownload = useCallback(() => {
+    const nextClicks = getStoredClicks() + 1;
+    if (typeof window !== 'undefined') {
+      window.localStorage.setItem(STORAGE_KEY, String(nextClicks));
+    }
     setStats((prev) => ({
       ...prev,
-      directDownloads: prev.directDownloads + 1,
-      totalDownloads: prev.totalDownloads + 1,
+      directDownloads: nextClicks,
+      totalDownloads: BASE_DOWNLOAD_OFFSET + prev.githubDownloads + nextClicks,
     }));
   }, []);
 
