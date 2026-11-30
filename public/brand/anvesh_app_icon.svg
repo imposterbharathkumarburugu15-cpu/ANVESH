@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#0E1726"/>
+      <stop offset="70%" stop-color="#070C15"/>
+      <stop offset="100%" stop-color="#03060B"/>
+    </radialGradient>
+
+    <!-- Cyan Intelligence Gradients -->
+    <linearGradient id="cyanBlade1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+    <linearGradient id="cyanBlade2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="shieldBorder" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#94A3B8" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <!-- Threat Phishing Hook Crimson Gradient -->
+    <linearGradient id="hookCrimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5252"/>
+      <stop offset="50%" stop-color="#FF1744"/>
+      <stop offset="100%" stop-color="#B71C1C"/>
+    </linearGradient>
+    <filter id="hookShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <filter id="apertureGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#00E5FF" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Squircle App Icon Base (Safe Area Padding) -->
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="url(#bgGlow)" stroke="#1E293B" stroke-width="3"/>
+
+  <!-- Subtle Shield Geometry Negative Space / Outer Contour -->
+  <path d="M 256,76 
+           C 346,76 392,94 404,106
+           C 404,228 376,336 256,416
+           C 136,336 108,228 108,106
+           C 120,94 166,76 256,76 Z" 
+        fill="#080F1D" 
+        stroke="url(#shieldBorder)" 
+        stroke-width="5" 
+        stroke-linejoin="round"/>
+
+  <!-- Outer Intelligent Eye Contours -->
+  <path d="M 120,256 
+           C 172,176 340,176 392,256 
+           C 340,336 172,336 120,256 Z" 
+        fill="#040810" 
+        stroke="#334155" 
+        stroke-width="4"/>
+
+  <!-- Trapped Phishing Hook (Descending Into The Eye) -->
+  <!-- Hook Eyelet Ring -->
+  <circle cx="218" cy="116" r="14" fill="none" stroke="url(#hookCrimson)" stroke-width="7" filter="url(#hookShadow)"/>
+  
+  <!-- Hook Shank (Interrupted / Clamped by Aperture) -->
+  <path d="M 218,130 
+           L 218,220 
+           C 218,276 230,302 266,302 
+           C 294,302 306,280 306,246 
+           L 306,224 
+           L 290,238 
+           L 298,212 
+           L 322,234 
+           L 306,252" 
+        fill="none" 
+        stroke="url(#hookCrimson)" 
+        stroke-width="14" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"
+        filter="url(#hookShadow)"/>
+
+  <!-- Sharp Barbed Hook Point & Fin -->
+  <path d="M 306,240 L 324,204 L 288,232 Z" fill="url(#hookCrimson)" filter="url(#hookShadow)"/>
+
+  <!-- Intelligent Iris / Aperture Blades (Trapping & Severing the Hook) -->
+  <!-- Blade 1: Top-Left Interceptor Blade -->
+  <path d="M 256,186 
+           C 284,186 312,198 326,220 
+           L 282,238 
+           C 274,228 266,222 256,222 
+           Z" 
+        fill="url(#cyanBlade1)" 
+        filter="url(#apertureGlow)"/>
+
+  <!-- Blade 2: Right Detection Flange -->
+  <path d="M 326,220 
+           C 336,236 338,256 332,274 
+           L 294,250 
+           C 298,242 296,234 290,228 
+           Z" 
+        fill="url(#cyanBlade2)"/>
+
+  <!-- Blade 3: Bottom Trap Clamp -->
+  <path d="M 332,274 
+           C 320,302 290,324 256,324 
+           L 256,278 
+           C 270,278 282,272 288,262 
+           Z" 
+        fill="url(#cyanBlade1)" 
+        filter="url(#apertureGlow)"/>
+
+  <!-- Blade 4: Bottom-Left Anchor -->
+  <path d="M 256,324 
+           C 224,324 196,306 182,284 
+           L 226,266 
+           C 234,276 244,280 256,280 
+           Z" 
+        fill="url(#cyanBlade2)"/>
+
+  <!-- Blade 5: Left Containment Jaw (Directly Pinning the Hook Shank) -->
+  <path d="M 182,284 
+           C 174,268 174,248 180,230 
+           L 222,254 
+           C 218,262 220,270 226,276 
+           Z" 
+        fill="url(#cyanBlade1)"/>
+
+  <!-- Blade 6: Top-Left Guillotine Cutter -->
+  <path d="M 180,230 
+           C 194,202 222,186 256,186 
+           L 256,232 
+           C 242,232 230,238 224,248 
+           Z" 
+        fill="url(#cyanBlade2)"/>
+
+  <!-- Central Pupil / Verification Core -->
+  <circle cx="256" cy="256" r="28" fill="#04070F" stroke="#00E5FF" stroke-width="4"/>
+  <circle cx="256" cy="256" r="10" fill="#E2E8F0"/>
+  <circle cx="261" cy="251" r="3.5" fill="#FFFFFF"/>
+
+  <!-- Hook Severing / Fracture Spark Arc (Interception Point) -->
+  <path d="M 210,214 L 226,218 L 222,226" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+</svg>

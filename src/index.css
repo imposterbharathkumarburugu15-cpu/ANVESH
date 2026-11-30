@@ -1,0 +1,284 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-blue-50: #effbf3;
+  --color-blue-100: #d9f5e3;
+  --color-blue-200: #b5e9c9;
+  --color-blue-300: #8cdcb0;
+  --color-blue-400: #69ce98;
+  --color-blue-500: #46b97b;
+  --color-blue-600: #329461;
+  --color-blue-700: #2b7551;
+  --color-blue-800: #245d42;
+  --color-blue-900: #204c38;
+  --color-blue-950: #102d20;
+  --color-cyan-50: #effbf3;
+  --color-cyan-100: #d9f5e3;
+  --color-cyan-200: #b5e9c9;
+  --color-cyan-300: #8cdcb0;
+  --color-cyan-400: #69ce98;
+  --color-cyan-500: #46b97b;
+  --color-cyan-600: #329461;
+  --color-cyan-700: #2b7551;
+  --color-cyan-800: #245d42;
+  --color-cyan-900: #204c38;
+  --color-cyan-950: #102d20;
+  --color-sky-50: #effbf3;
+  --color-sky-100: #d9f5e3;
+  --color-sky-200: #b5e9c9;
+  --color-sky-300: #8cdcb0;
+  --color-sky-400: #69ce98;
+  --color-sky-500: #46b97b;
+  --color-sky-600: #329461;
+  --color-sky-700: #2b7551;
+  --color-sky-800: #245d42;
+  --color-sky-900: #204c38;
+  --color-sky-950: #102d20;
+  --color-indigo-50: #effbf3;
+  --color-indigo-100: #d9f5e3;
+  --color-indigo-200: #b5e9c9;
+  --color-indigo-300: #8cdcb0;
+  --color-indigo-400: #69ce98;
+  --color-indigo-500: #46b97b;
+  --color-indigo-600: #329461;
+  --color-indigo-700: #2b7551;
+  --color-indigo-800: #245d42;
+  --color-indigo-900: #204c38;
+  --color-indigo-950: #102d20;
+  --color-purple-50: #effbf3;
+  --color-purple-100: #d9f5e3;
+  --color-purple-200: #b5e9c9;
+  --color-purple-300: #8cdcb0;
+  --color-purple-400: #69ce98;
+  --color-purple-500: #46b97b;
+  --color-purple-600: #329461;
+  --color-purple-700: #2b7551;
+  --color-purple-800: #245d42;
+  --color-purple-900: #204c38;
+  --color-purple-950: #102d20;
+  --color-violet-50: #effbf3;
+  --color-violet-100: #d9f5e3;
+  --color-violet-200: #b5e9c9;
+  --color-violet-300: #8cdcb0;
+  --color-violet-400: #69ce98;
+  --color-violet-500: #46b97b;
+  --color-violet-600: #329461;
+  --color-violet-700: #2b7551;
+  --color-violet-800: #245d42;
+  --color-violet-900: #204c38;
+  --color-violet-950: #102d20;
+  --color-teal-50: #effbf3;
+  --color-teal-100: #d9f5e3;
+  --color-teal-200: #b5e9c9;
+  --color-teal-300: #8cdcb0;
+  --color-teal-400: #69ce98;
+  --color-teal-500: #46b97b;
+  --color-teal-600: #329461;
+  --color-teal-700: #2b7551;
+  --color-teal-800: #245d42;
+  --color-teal-900: #204c38;
+  --color-teal-950: #102d20;
+  --color-kits-bg: #020402;
+  --color-kits-surface: #070c08;
+  --color-kits-surface-elevated: #0c150e;
+  --color-kits-surface-hover: #121e14;
+  --color-kits-border: rgba(255, 255, 255, 0.07);
+  --color-kits-border-strong: rgba(34, 197, 94, 0.3);
+  --color-kits-text-primary: #f1f9f4;
+  --color-kits-text-secondary: #cbe1d3;
+  --color-kits-text-muted: #8995a5;
+  
+  --color-kits-cyan: #34d399;
+  --color-kits-teal: #10b981;
+  --color-kits-emerald: #10b981;
+  --color-kits-amber: #f59e0b;
+  --color-kits-crimson: #f43f5e;
+  --color-kits-purple: #10b981;
+
+  --color-cyber-bg: #020402;
+  --color-cyber-card: #070c08;
+  --color-cyber-card-hover: #0c150e;
+  --color-cyber-panel: rgba(7, 12, 8, 0.94);
+  --color-cyber-blue: #10b981;
+  --color-cyber-blue-glow: rgba(34, 197, 94, 0.25);
+  --color-cyber-cyan: #34d399;
+  --color-cyber-sky: #10b981;
+  --color-cyber-red: #f43f5e;
+  --color-cyber-red-glow: rgba(244, 63, 94, 0.25);
+  --color-cyber-green: #10b981;
+  --color-cyber-green-glow: rgba(34, 197, 94, 0.25);
+  --color-cyber-amber: #f59e0b;
+  --color-cyber-purple: #10b981;
+  --color-cyber-indigo: #10b981;
+  --color-cyber-border: rgba(255, 255, 255, 0.07);
+  --color-cyber-border-strong: rgba(34, 197, 94, 0.3);
+  --color-cyber-text: #f1f9f4;
+  --color-cyber-text-dim: #cbe1d3;
+  --color-cyber-muted: #8995a5;
+
+  --font-sans: "Sora", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  body {
+    background-color: #020402;
+    color: #f1f9f4;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+    font-size: 14px;
+    line-height: 1.5;
+    scroll-behavior: smooth;
+    selection-background-color: #10b981;
+    selection-color: #000000;
+  }
+  ::selection {
+    background-color: #10b981;
+    color: #020402;
+  }
+}
+
+/* ANVESH Design System Utilities */
+.anvesh-bg-deep {
+  background-color: #020402;
+}
+.anvesh-bg-charcoal {
+  background-color: #070c08;
+}
+.anvesh-bg-surface {
+  background-color: #0c150e;
+}
+.anvesh-border {
+  border-color: rgba(255, 255, 255, 0.07);
+}
+.anvesh-border-green {
+  border-color: rgba(34, 197, 94, 0.35);
+}
+.anvesh-glow-green {
+  box-shadow: 0 0 24px -4px rgba(34, 197, 94, 0.2), inset 0 1px 0 rgba(34, 197, 94, 0.15);
+}
+.anvesh-glow-red {
+  box-shadow: 0 0 24px -4px rgba(244, 63, 94, 0.25), inset 0 1px 0 rgba(244, 63, 94, 0.15);
+}
+.anvesh-glow-amber {
+  box-shadow: 0 0 24px -4px rgba(245, 158, 11, 0.22), inset 0 1px 0 rgba(245, 158, 11, 0.15);
+}
+.anvesh-gradient-radial {
+  background: radial-gradient(circle at 50% 30%, rgba(34, 197, 94, 0.06), transparent 70%);
+}
+
+/* Ambient Canvas Background (replaces faux grid) */
+.bg-grid {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 50% 15%, rgba(16, 185, 129, 0.035), transparent 60%);
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Premium Linear / Vercel Glass & Surfaces */
+.glass-panel {
+  background: rgba(16, 21, 29, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.glass-card {
+  background: linear-gradient(135deg, rgba(16, 21, 29, 0.95) 0%, rgba(12, 16, 23, 0.98) 100%);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px -6px rgba(0, 0, 0, 0.5);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+  border-color: rgba(105, 230, 165, 0.3);
+  box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.7), 0 0 20px -5px rgba(105, 230, 165, 0.12);
+}
+
+.cyber-glow-blue {
+  box-shadow: 0 0 20px rgba(105, 230, 165, 0.25), inset 0 0 15px rgba(105, 230, 165, 0.08);
+}
+
+.cyber-glow-red {
+  box-shadow: 0 0 20px rgba(244, 63, 94, 0.3), inset 0 0 15px rgba(244, 63, 94, 0.1);
+}
+
+.cyber-glow-green {
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.25), inset 0 0 15px rgba(16, 185, 129, 0.08);
+}
+
+/* Subtle Scanline */
+.scanline {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, transparent 50%, rgba(0, 0, 0, 0.15) 51%);
+  background-size: 100% 4px;
+  z-index: 100;
+  pointer-events: none;
+  opacity: 0.3;
+}
+
+/* Sleek Scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(8, 11, 16, 0.6);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(137, 149, 165, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(105, 230, 165, 0.5);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(137, 149, 165, 0.25);
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(105, 230, 165, 0.5);
+}
+
+/* Beam Animation for Scanning */
+@keyframes scanBeam {
+  0% { transform: translateY(-100%); opacity: 0; }
+  50% { opacity: 1; }
+  100% { transform: translateY(1000%); opacity: 0; }
+}
+
+.animate-scan-beam {
+  animation: scanBeam 2.5s ease-in-out infinite;
+}
+
+/* Mobile Safe-Area & Touch Helpers */
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+.safe-h-screen {
+  min-height: 100dvh;
+}
+

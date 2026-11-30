@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Standalone Transparent Vector Symbol: Scalable from 32px to 1024px -->
+  <defs>
+    <!-- Cyan Protection Gradient -->
+    <linearGradient id="symCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4DFFFF"/>
+      <stop offset="50%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#0088A8"/>
+    </linearGradient>
+
+    <!-- Crimson Threat Gradient -->
+    <linearGradient id="symCrimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF4D6D"/>
+      <stop offset="50%" stop-color="#FF1744"/>
+      <stop offset="100%" stop-color="#C6002A"/>
+    </linearGradient>
+
+    <!-- Negative Space Containment Mask -->
+    <mask id="symMask">
+      <rect width="512" height="512" fill="#FFFFFF"/>
+      <line x1="200" y1="160" x2="312" y2="352" stroke="#000000" stroke-width="10" stroke-linecap="round"/>
+      <line x1="160" y1="280" x2="352" y2="280" stroke="#000000" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="256" cy="256" r="34" fill="#000000"/>
+    </mask>
+  </defs>
+
+  <!-- ==================== PHISHING HOOK (INTERCEPTED THREAT) ==================== -->
+  <g mask="url(#symMask)">
+    <!-- Hook Eyelet -->
+    <circle cx="346" cy="120" r="16" fill="none" stroke="url(#symCrimson)" stroke-width="9"/>
+    <!-- Hook Shank -->
+    <line x1="334" y1="132" x2="276" y2="236" stroke="url(#symCrimson)" stroke-width="11" stroke-linecap="round"/>
+    <!-- Hook Bend & Barb -->
+    <path d="M 276 236 L 276 294 A 52 52 0 0 1 172 294 L 172 236 L 196 266 L 172 246" 
+          fill="none" 
+          stroke="url(#symCrimson)" 
+          stroke-width="11" 
+          stroke-linejoin="miter" 
+          stroke-linecap="round"/>
+    <polygon points="172,232 196,266 172,252" fill="url(#symCrimson)"/>
+  </g>
+
+  <!-- ==================== INTELLIGENT APERTURE SHIELD ==================== -->
+  <!-- Outer Perimeter Arcs -->
+  <g fill="none" stroke="url(#symCyan)" stroke-width="9" stroke-linecap="round">
+    <path d="M 170 120 A 176 176 0 0 1 342 120"/>
+    <path d="M 408 256 A 176 176 0 0 1 296 414"/>
+    <path d="M 216 414 A 176 176 0 0 1 104 256"/>
+  </g>
+
+  <!-- Interlocking Containment Blades -->
+  <g fill="none" stroke="url(#symCyan)" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 334 140 L 256 210 L 320 256"/>
+    <path d="M 372 290 L 284 316 L 244 380"/>
+    <path d="M 210 380 L 196 296 L 140 290"/>
+    <path d="M 140 220 L 220 200 L 200 134"/>
+    <path d="M 230 148 L 298 184 L 284 256"/>
+  </g>
+
+  <!-- Central Detection Hex Core -->
+  <polygon points="256,224 284,240 284,272 256,288 228,272 228,240" 
+           fill="#090C15" 
+           stroke="#00E5FF" 
+           stroke-width="6"/>
+  <circle cx="256" cy="256" r="9" fill="#00E5FF"/>
+  <circle cx="256" cy="256" r="3.5" fill="#FFFFFF"/>
+</svg>

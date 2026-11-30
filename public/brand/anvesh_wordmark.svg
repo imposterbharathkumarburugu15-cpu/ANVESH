@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 160" width="100%" height="100%">
+  <!-- ANVESH Custom Geometric Wordmark -->
+  <g fill="#FFFFFF" transform="translate(10, 20)">
+    <!-- Letter A: Sharp architectural apex with custom aperture notch crossbar -->
+    <path d="M 52,110 L 18,110 L 58,10 L 82,10 L 122,110 L 88,110 L 80,88 L 60,88 Z M 70,38 L 65,72 L 75,72 Z"/>
+    <!-- Natural Security Green Accent inside A's counter aperture (Zero Blue) -->
+    <polygon points="66,74 74,74 70,82" fill="#25D366"/>
+
+    <!-- Letter N: Precision monospace vertical stems with razor diagonal -->
+    <path d="M 148,10 L 174,10 L 222,80 L 222,10 L 248,10 L 248,110 L 222,110 L 174,40 L 174,110 L 148,110 Z"/>
+
+    <!-- Letter V: Clean modernist angle matching A's slope -->
+    <path d="M 276,10 L 304,10 L 334,88 L 364,10 L 392,10 L 348,110 L 320,110 Z"/>
+
+    <!-- Letter E: Geometric arms with equalized optical rhythm -->
+    <path d="M 420,10 L 498,10 L 498,34 L 448,34 L 448,48 L 490,48 L 490,72 L 448,72 L 448,86 L 498,86 L 498,110 L 420,110 Z"/>
+
+    <!-- Letter S: Dynamic cybernetic geometric curves with horizontal termination -->
+    <path d="M 588,32 C 580,18 564,10 546,10 C 524,10 510,22 510,38 C 510,54 522,62 546,68 L 560,72 C 574,76 580,80 580,90 C 580,100 568,110 546,110 C 526,110 512,98 506,84 L 530,76 C 534,84 540,88 548,88 C 556,88 560,84 560,78 C 560,72 554,68 538,64 L 526,60 C 506,54 492,44 492,30 C 492,12 510,0 544,0 C 568,0 588,10 600,26 Z" transform="translate(14, 0)"/>
+
+    <!-- Letter H: Balanced structural pillar -->
+    <path d="M 640,10 L 666,10 L 666,48 L 710,48 L 710,10 L 736,10 L 736,110 L 710,110 L 710,72 L 666,72 L 666,110 L 640,110 Z"/>
+  </g>
+</svg>

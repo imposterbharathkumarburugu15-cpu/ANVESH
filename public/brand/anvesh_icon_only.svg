@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Natural Security Green Gradients (No Blue/Cyan) -->
+    <linearGradient id="symGreen1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#25D366"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="symGreen2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <!-- Controlled Red Threat Hook -->
+    <linearGradient id="symCrimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5252"/>
+      <stop offset="50%" stop-color="#FF1744"/>
+      <stop offset="100%" stop-color="#C62828"/>
+    </linearGradient>
+    <!-- Subtle Shield Border with Green Accent -->
+    <linearGradient id="symShield" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="50%" stop-color="#25D366" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#18221B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Protective Shield Contour -->
+  <path d="M 256,54 
+           C 356,54 406,74 418,88
+           C 418,224 388,346 256,436
+           C 124,346 94,224 94,88
+           C 106,74 156,54 256,54 Z" 
+        fill="none" 
+        stroke="url(#symShield)" 
+        stroke-width="14" 
+        stroke-linejoin="round"/>
+
+  <!-- Intelligent Detection Eye Contour -->
+  <path d="M 108,245 
+           C 166,155 346,155 404,245 
+           C 346,335 166,335 108,245 Z" 
+        fill="#060E08" 
+        stroke="#475569" 
+        stroke-width="8"/>
+
+  <!-- Barbed Phishing Hook (Intercepted & Held by Aperture in Controlled Red) -->
+  <circle cx="214" cy="98" r="15" fill="none" stroke="url(#symCrimson)" stroke-width="8"/>
+  <path d="M 214,113 
+           L 214,212 
+           C 214,272 228,300 266,300 
+           C 298,300 310,274 310,238 
+           L 310,214" 
+        fill="none" 
+        stroke="url(#symCrimson)" 
+        stroke-width="16" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"/>
+  <!-- Barb Point -->
+  <path d="M 310,232 L 328,194 L 292,224 Z" fill="url(#symCrimson)"/>
+
+  <!-- Natural Security Green Iris Detection Aperture (Trap Mechanism) -->
+  <path d="M 256,170 C 288,170 318,184 334,208 L 286,228 C 278,216 268,210 256,210 Z" fill="url(#symGreen1)"/>
+  <path d="M 334,208 C 346,226 348,248 342,268 L 298,242 C 302,232 300,224 294,218 Z" fill="url(#symGreen2)"/>
+  <path d="M 342,268 C 328,300 294,320 256,320 L 256,270 C 272,270 286,262 292,252 Z" fill="url(#symGreen1)"/>
+  <path d="M 256,320 C 220,320 188,300 174,276 L 222,256 C 230,268 242,272 256,272 Z" fill="url(#symGreen2)"/>
+  <path d="M 174,276 C 166,258 166,236 172,216 L 218,242 C 214,252 216,260 222,266 Z" fill="url(#symGreen1)"/>
+  <path d="M 172,216 C 188,184 220,170 256,170 L 256,220 C 240,220 226,228 220,238 Z" fill="url(#symGreen2)"/>
+
+  <!-- Core Pupil -->
+  <circle cx="256" cy="245" r="30" fill="#030805" stroke="#25D366" stroke-width="5"/>
+  <circle cx="256" cy="245" r="11" fill="#F8FAFC"/>
+</svg>

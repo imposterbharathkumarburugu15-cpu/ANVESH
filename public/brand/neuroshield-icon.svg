@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#111625"/>
+      <stop offset="60%" stop-color="#090C15"/>
+      <stop offset="100%" stop-color="#05070B"/>
+    </radialGradient>
+
+    <!-- Electric Cyan Protection Glow -->
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4DFFFF"/>
+      <stop offset="50%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#0088A8"/>
+    </linearGradient>
+
+    <!-- Crimson Threat Hook Gradient -->
+    <linearGradient id="crimsonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF4D6D"/>
+      <stop offset="50%" stop-color="#FF1744"/>
+      <stop offset="100%" stop-color="#C6002A"/>
+    </linearGradient>
+
+    <!-- Subtle Neural Core Glow -->
+    <filter id="coreGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+
+    <!-- Negative Space Mask for Interception -->
+    <mask id="containmentMask">
+      <!-- White reveals everything -->
+      <rect width="512" height="512" fill="#FFFFFF"/>
+      <!-- Intercepting blade cut lines create razor-sharp negative space across the hook -->
+      <line x1="200" y1="160" x2="312" y2="352" stroke="#000000" stroke-width="8" stroke-linecap="round"/>
+      <line x1="160" y1="280" x2="352" y2="280" stroke="#000000" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="256" cy="256" r="32" fill="#000000"/>
+    </mask>
+  </defs>
+
+  <!-- App Icon Squircle Background (Standard Android Adaptive Icon 512px) -->
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#bgGrad)" stroke="#1A2238" stroke-width="2"/>
+
+  <!-- Subtle Concentric Radar Grid (Neural Aperture Sensing) -->
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#00E5FF" stroke-width="1.5" stroke-opacity="0.12"/>
+  <circle cx="256" cy="256" r="148" fill="none" stroke="#00E5FF" stroke-width="1.5" stroke-dasharray="6 8" stroke-opacity="0.2"/>
+
+  <!-- ==================== THE PHISHING HOOK (THREAT LAYER) ==================== -->
+  <!-- Masked by the aperture blades to visually demonstrate structural containment -->
+  <g mask="url(#containmentMask)">
+    <!-- Hook Eyelet (Origin of the attack line entering from upper right) -->
+    <circle cx="346" cy="120" r="16" fill="none" stroke="url(#crimsonGrad)" stroke-width="8"/>
+    
+    <!-- Hook Shank -->
+    <line x1="334" y1="132" x2="276" y2="236" stroke="url(#crimsonGrad)" stroke-width="10" stroke-linecap="round"/>
+    
+    <!-- Hook Deep Bend & Barb (Entering Aperture Center) -->
+    <path d="M 276 236 
+             L 276 294 
+             A 52 52 0 0 1 172 294 
+             L 172 236 
+             L 196 266 
+             L 172 246" 
+          fill="none" 
+          stroke="url(#crimsonGrad)" 
+          stroke-width="10" 
+          stroke-linejoin="miter" 
+          stroke-miterlimit="4"
+          stroke-linecap="round"/>
+          
+    <!-- Sharp Barb Fill -->
+    <polygon points="172,232 196,266 172,252" fill="url(#crimsonGrad)"/>
+  </g>
+
+  <!-- ==================== THE INTELLIGENT APERTURE / SHIELD ==================== -->
+  <!-- Outer Shield Ring Arcs with Precision Angular Gaps -->
+  <g fill="none" stroke="url(#cyanGrad)" stroke-width="8" stroke-linecap="round">
+    <!-- Top Arc Segment -->
+    <path d="M 170 120 A 176 176 0 0 1 342 120"/>
+    <!-- Bottom Right Arc Segment -->
+    <path d="M 408 256 A 176 176 0 0 1 296 414"/>
+    <!-- Bottom Left Arc Segment -->
+    <path d="M 216 414 A 176 176 0 0 1 104 256"/>
+  </g>
+
+  <!-- Sensor Calibration Ticks on Perimeter -->
+  <g stroke="#00E5FF" stroke-width="3" stroke-linecap="round" stroke-opacity="0.7">
+    <line x1="256" y1="72" x2="256" y2="84"/>
+    <line x1="440" y1="256" x2="428" y2="256"/>
+    <line x1="256" y1="440" x2="256" y2="428"/>
+    <line x1="72" y1="256" x2="84" y2="256"/>
+  </g>
+
+  <!-- Geometric Interlocking Aperture Blades (Trapping the Threat) -->
+  <g fill="none" stroke="url(#cyanGrad)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Blade 1: Top-Right Interceptor (Locking the Shank) -->
+    <path d="M 334 140 L 256 210 L 320 256"/>
+    <!-- Blade 2: Bottom-Right Clamping Jaw -->
+    <path d="M 372 290 L 284 316 L 244 380"/>
+    <!-- Blade 3: Bottom Cradle -->
+    <path d="M 210 380 L 196 296 L 140 290"/>
+    <!-- Blade 4: Left Shield Barrier (Blocking Barb Escape) -->
+    <path d="M 140 220 L 220 200 L 200 134"/>
+    <!-- Blade 5: Central Closure Hex-Gate -->
+    <path d="M 230 148 L 298 184 L 284 256"/>
+  </g>
+
+  <!-- Central Detection Core Focal Eye -->
+  <g filter="url(#coreGlow)">
+    <!-- Hexagonal Focal Chamber -->
+    <polygon points="256,224 284,240 284,272 256,288 228,272 228,240" 
+             fill="#090C15" 
+             stroke="#00E5FF" 
+             stroke-width="5"/>
+             
+    <!-- Inner Pulsing Pupil -->
+    <circle cx="256" cy="256" r="10" fill="#00E5FF"/>
+    <circle cx="256" cy="256" r="4" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Threat Trapped Crosshair Target Indicator (Subtle Red Target Lock) -->
+  <g stroke="#FF1744" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8">
+    <circle cx="172" cy="242" r="14" fill="none" stroke-dasharray="3 3"/>
+    <line x1="172" y1="222" x2="172" y2="226"/>
+    <line x1="172" y1="258" x2="172" y2="262"/>
+    <line x1="152" y1="242" x2="156" y2="242"/>
+    <line x1="188" y1="242" x2="192" y2="242"/>
+  </g>
+</svg>
